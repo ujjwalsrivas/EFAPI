@@ -2,6 +2,8 @@
 using MyEFApi.Models;
 using MyEFApi.DbContext;
 using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
 
 namespace MyEFApi.Repository
 {
@@ -23,9 +25,10 @@ namespace MyEFApi.Repository
             return student;
         }
 
-        public List<Students> GetStudents()
+        public async Task<List<Students>> GetStudents()
         {
-            return _context.Students.ToList();
+            var students = await _context.Students.ToListAsync();
+            return students;
         }
 
         public Students DeleteStudent(int id)

@@ -38,3 +38,4 @@ C:\Users\urwas\source\repos\MyEFApi\MyEFApi\obj\Debug\net5.0\refint\MyEFApi.dll
 C:\Users\urwas\source\repos\MyEFApi\MyEFApi\obj\Debug\net5.0\MyEFApi.pdb
 C:\Users\urwas\source\repos\MyEFApi\MyEFApi\obj\Debug\net5.0\MyEFApi.genruntimeconfig.cache
 C:\Users\urwas\source\repos\MyEFApi\MyEFApi\obj\Debug\net5.0\ref\MyEFApi.dll
+C:\Users\urwas\source\repos\MyEFApi\MyEFApi\obj\Debug\net5.0\MyEFApi.sourcelink.json

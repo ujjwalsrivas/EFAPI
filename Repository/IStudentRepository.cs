@@ -1,10 +1,11 @@
 ﻿using System.Collections.Generic;
 using MyEFApi.Models;
+using System.Threading.Tasks;
 namespace MyEFApi.Repository
 {
     public interface IStudentRepository
     {
-        public List<Students> GetStudents();
+        public Task<List<Students>> GetStudents();
 
         public Students AddStudent(Students student);
 

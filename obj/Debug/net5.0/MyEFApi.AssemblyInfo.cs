@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyEFApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+669a7bf10e89733143f6f70af90d792d9bcd6c00")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyEFApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyEFApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

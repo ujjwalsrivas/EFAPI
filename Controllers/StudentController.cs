@@ -2,6 +2,7 @@
 using Microsoft.AspNetCore.Mvc;
 using MyEFApi.Models;
 using MyEFApi.Repository;
+using System.Threading.Tasks;
 
 namespace MyEFApi.Controllers
 {
@@ -17,9 +18,12 @@ namespace MyEFApi.Controllers
 
         [Route("")]
         [HttpGet]
-        public ActionResult GetAllStudents()
+        public async Task<ActionResult> GetAllStudents()
         {
-            return Ok(this.studentRepository.GetStudents());
+
+            await Task.Delay(10000);
+            var students = await this.studentRepository.GetStudents();
+            return Ok(students);
         }
 
         [Route("")]
